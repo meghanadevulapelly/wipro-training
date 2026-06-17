@@ -1,9 +1,5 @@
 //program to read student marks and display student pass or fail
 
-/*above 70 distinction
-
-60-70 -1st class
-50-60-2nd class*/
 
 import java.util.Scanner;
 class StudentMarks
@@ -19,7 +15,7 @@ class StudentMarks
 		int m6=sc.nextInt();
 
 		int total=m1+m2+m3+m4+m5+m6;
-		float avg=total/6;
+		float avg=total/6.0f;
 		System.out.println("Total : "+ total);
 		System.out.println("Average : "+avg);
 
@@ -44,5 +40,6 @@ class StudentMarks
 		{
 			System.out.println("pass");
 		}
+		sc.close();
 	}
 }
